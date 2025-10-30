@@ -5,12 +5,19 @@
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="aydin.firebasedemo.SecondaryController">
-    <children>
-        <Label text="Secondary View" />
-        <Button fx:id="secondaryButton" onAction="#switchToPrimary" text="Switch to Primary View" />
-    </children>
-    <padding>
-        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
-    </padding>
+<VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="aydin.firebasedemo.SecondaryController" stylesheets="@styles.css">
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   
+   <VBox alignment="CENTER" styleClass="container" spacing="25" maxWidth="400">
+      <padding>
+         <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+      </padding>
+      
+      <Label text="Secondary View" styleClass="title" />
+      <Label text="This is the secondary screen" styleClass="subtitle" />
+      
+      <Button fx:id="switchToPrimaryViewButton" onAction="#switchToPrimary" text="Switch to Primary View" styleClass="button-primary" prefWidth="200" />
+   </VBox>
 </VBox>
